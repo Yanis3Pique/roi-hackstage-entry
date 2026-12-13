@@ -1,0 +1,912 @@
+{
+  "creators": [
+    {
+      "id": "ioana",
+      "displayName": "Ioana Pop",
+      "handle": "ioana.filmeaza",
+      "location": "Cluj",
+      "categories": [
+        "lifestyle",
+        "food"
+      ],
+      "avatarUrl": "/demo/assets/img/a-64.webp",
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": null
+        },
+        {
+          "platform": "reels",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "ioana-1",
+          "mediaUrl": "/demo/assets/img/c-64.webp",
+          "thumbnailUrl": "/demo/assets/img/c-64.webp",
+          "caption": "Testez băutura asta de trei zile. Verdictul:"
+        },
+        {
+          "clipId": "ioana-2",
+          "mediaUrl": "/demo/assets/img/c-816.webp",
+          "thumbnailUrl": "/demo/assets/img/c-816.webp",
+          "caption": "POV: vrei să filmezi apusul, dar ți-e sete"
+        },
+        {
+          "clipId": "ioana-p1",
+          "mediaUrl": "/demo/assets/img/c-239.webp",
+          "thumbnailUrl": "/demo/assets/img/c-239.webp",
+          "caption": "Portofoliu Ioana Pop · lifestyle, food"
+        }
+      ]
+    },
+    {
+      "id": "andrei",
+      "displayName": "Andrei Munteanu",
+      "handle": "andrei.gusta",
+      "location": "București",
+      "categories": [
+        "food"
+      ],
+      "avatarUrl": "/demo/assets/img/a-1005.webp",
+      "platforms": [
+        {
+          "platform": "shorts",
+          "followers": null
+        },
+        {
+          "platform": "tiktok",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "andrei-1",
+          "mediaUrl": "/demo/assets/img/c-395.webp",
+          "thumbnailUrl": "/demo/assets/img/c-395.webp",
+          "caption": "Am testat cea mai scumpă cafea din oraș"
+        },
+        {
+          "clipId": "andrei-p1",
+          "mediaUrl": "/demo/assets/img/c-513.webp",
+          "thumbnailUrl": "/demo/assets/img/c-513.webp",
+          "caption": "Portofoliu Andrei Munteanu · food"
+        },
+        {
+          "clipId": "andrei-p2",
+          "mediaUrl": "/demo/assets/img/c-1060.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1060.webp",
+          "caption": "Portofoliu Andrei Munteanu · food"
+        }
+      ]
+    },
+    {
+      "id": "maria",
+      "displayName": "Maria Stan",
+      "handle": "maria.studio",
+      "location": "București",
+      "categories": [
+        "food"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 41800
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "maria-1",
+          "mediaUrl": "/demo/assets/img/c-63.webp",
+          "thumbnailUrl": "/demo/assets/img/c-63.webp",
+          "caption": "Cafeaua perfectă în 3 pași"
+        },
+        {
+          "clipId": "maria-2",
+          "mediaUrl": "/demo/assets/img/c-1080.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1080.webp",
+          "caption": "Toast cu fructe pentru Revelion. Rețeta e în descriere"
+        },
+        {
+          "clipId": "maria-p1",
+          "mediaUrl": "/demo/assets/img/c-26.webp",
+          "thumbnailUrl": "/demo/assets/img/c-26.webp",
+          "caption": "Portofoliu Maria Stan · food"
+        }
+      ]
+    },
+    {
+      "id": "radu",
+      "displayName": "Radu Ene",
+      "handle": "radu.taie",
+      "location": "Iași",
+      "categories": [
+        "travel",
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 22500
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "radu-1",
+          "mediaUrl": "/demo/assets/img/c-348.webp",
+          "thumbnailUrl": "/demo/assets/img/c-348.webp",
+          "caption": "Bucureștiul în 15 secunde"
+        },
+        {
+          "clipId": "radu-p1",
+          "mediaUrl": "/demo/assets/img/c-352.webp",
+          "thumbnailUrl": "/demo/assets/img/c-352.webp",
+          "caption": "Portofoliu Radu Ene · travel, lifestyle"
+        },
+        {
+          "clipId": "radu-p2",
+          "mediaUrl": "/demo/assets/img/c-692.webp",
+          "thumbnailUrl": "/demo/assets/img/c-692.webp",
+          "caption": "Portofoliu Radu Ene · travel, lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "displayName": "Elena Dobre",
+      "handle": "elena.lumina",
+      "location": "Brașov",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 6300
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "elena-1",
+          "mediaUrl": "/demo/assets/img/c-778.webp",
+          "thumbnailUrl": "/demo/assets/img/c-778.webp",
+          "caption": "Seri lente de decembrie"
+        },
+        {
+          "clipId": "elena-p1",
+          "mediaUrl": "/demo/assets/img/c-65.webp",
+          "thumbnailUrl": "/demo/assets/img/c-65.webp",
+          "caption": "Portofoliu Elena Dobre · lifestyle"
+        },
+        {
+          "clipId": "elena-p2",
+          "mediaUrl": "/demo/assets/img/c-785.webp",
+          "thumbnailUrl": "/demo/assets/img/c-785.webp",
+          "caption": "Portofoliu Elena Dobre · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "bianca",
+      "displayName": "Bianca Marin",
+      "handle": "bianca.zice",
+      "location": "Timișoara",
+      "categories": [
+        "food",
+        "comedy"
+      ],
+      "avatarUrl": "/demo/assets/img/a-822.webp",
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 2140
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "bianca-1",
+          "mediaUrl": "/demo/assets/img/c-822.webp",
+          "thumbnailUrl": "/demo/assets/img/c-822.webp",
+          "caption": "Când copilul îți face recenzia la gustări"
+        },
+        {
+          "clipId": "bianca-p1",
+          "mediaUrl": "/demo/assets/img/c-838.webp",
+          "thumbnailUrl": "/demo/assets/img/c-838.webp",
+          "caption": "Portofoliu Bianca Marin · food, comedy"
+        },
+        {
+          "clipId": "bianca-p2",
+          "mediaUrl": "/demo/assets/img/c-342.webp",
+          "thumbnailUrl": "/demo/assets/img/c-342.webp",
+          "caption": "Portofoliu Bianca Marin · food, comedy"
+        }
+      ]
+    },
+    {
+      "id": "vlad",
+      "displayName": "Vlad Ionescu",
+      "handle": "vlad.desface",
+      "location": "Constanța",
+      "categories": [
+        "tech"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "shorts",
+          "followers": null
+        },
+        {
+          "platform": "tiktok",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "vlad-p1",
+          "mediaUrl": "/demo/assets/img/c-3.webp",
+          "thumbnailUrl": "/demo/assets/img/c-3.webp",
+          "caption": "Portofoliu Vlad Ionescu · tech"
+        },
+        {
+          "clipId": "vlad-p2",
+          "mediaUrl": "/demo/assets/img/c-20.webp",
+          "thumbnailUrl": "/demo/assets/img/c-20.webp",
+          "caption": "Portofoliu Vlad Ionescu · tech"
+        },
+        {
+          "clipId": "vlad-p3",
+          "mediaUrl": "/demo/assets/img/c-319.webp",
+          "thumbnailUrl": "/demo/assets/img/c-319.webp",
+          "caption": "Portofoliu Vlad Ionescu · tech"
+        }
+      ]
+    },
+    {
+      "id": "ana",
+      "displayName": "Ana Georgescu",
+      "handle": "ana.acasa",
+      "location": "Sibiu",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": "/demo/assets/img/a-823.webp",
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": null
+        },
+        {
+          "platform": "reels",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "ana-1",
+          "mediaUrl": "/demo/assets/img/c-660.webp",
+          "thumbnailUrl": "/demo/assets/img/c-660.webp",
+          "caption": "Revelion acasă, varianta fără bani"
+        },
+        {
+          "clipId": "ana-p1",
+          "mediaUrl": "/demo/assets/img/c-823.webp",
+          "thumbnailUrl": "/demo/assets/img/c-823.webp",
+          "caption": "Portofoliu Ana Georgescu · lifestyle"
+        },
+        {
+          "clipId": "ana-p2",
+          "mediaUrl": "/demo/assets/img/c-815.webp",
+          "thumbnailUrl": "/demo/assets/img/c-815.webp",
+          "caption": "Portofoliu Ana Georgescu · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "cristina",
+      "displayName": "Cristina Matei",
+      "handle": "cristina.glow",
+      "location": "București",
+      "categories": [
+        "beauty"
+      ],
+      "avatarUrl": "/demo/assets/img/a-1027.webp",
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 48900
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "cristina-1",
+          "mediaUrl": "/demo/assets/img/c-1027.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1027.webp",
+          "caption": "Rutina mea de seară, pas cu pas"
+        },
+        {
+          "clipId": "cristina-p1",
+          "mediaUrl": "/demo/assets/img/c-1068.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1068.webp",
+          "caption": "Portofoliu Cristina Matei · beauty"
+        },
+        {
+          "clipId": "cristina-p2",
+          "mediaUrl": "/demo/assets/img/c-365.webp",
+          "thumbnailUrl": "/demo/assets/img/c-365.webp",
+          "caption": "Portofoliu Cristina Matei · beauty"
+        }
+      ]
+    },
+    {
+      "id": "mihai",
+      "displayName": "Mihai Popa",
+      "handle": "mihai.rade",
+      "location": "Cluj",
+      "categories": [
+        "comedy"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 31000
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "mihai-p1",
+          "mediaUrl": "/demo/assets/img/c-237.webp",
+          "thumbnailUrl": "/demo/assets/img/c-237.webp",
+          "caption": "Portofoliu Mihai Popa · comedy"
+        },
+        {
+          "clipId": "mihai-p2",
+          "mediaUrl": "/demo/assets/img/c-1062.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1062.webp",
+          "caption": "Portofoliu Mihai Popa · comedy"
+        },
+        {
+          "clipId": "mihai-p3",
+          "mediaUrl": "/demo/assets/img/c-22.webp",
+          "thumbnailUrl": "/demo/assets/img/c-22.webp",
+          "caption": "Portofoliu Mihai Popa · comedy"
+        }
+      ]
+    },
+    {
+      "id": "teodora",
+      "displayName": "Teodora Ilie",
+      "handle": "teo.prin.oras",
+      "location": "Iași",
+      "categories": [
+        "travel",
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 1870
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "teodora-p1",
+          "mediaUrl": "/demo/assets/img/c-129.webp",
+          "thumbnailUrl": "/demo/assets/img/c-129.webp",
+          "caption": "Portofoliu Teodora Ilie · travel, lifestyle"
+        },
+        {
+          "clipId": "teodora-p2",
+          "mediaUrl": "/demo/assets/img/c-390.webp",
+          "thumbnailUrl": "/demo/assets/img/c-390.webp",
+          "caption": "Portofoliu Teodora Ilie · travel, lifestyle"
+        },
+        {
+          "clipId": "teodora-p3",
+          "mediaUrl": "/demo/assets/img/c-375.webp",
+          "thumbnailUrl": "/demo/assets/img/c-375.webp",
+          "caption": "Portofoliu Teodora Ilie · travel, lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "sorin",
+      "displayName": "Sorin Neagu",
+      "handle": "sorin.pecadru",
+      "location": "Oradea",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": null
+        },
+        {
+          "platform": "shorts",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "sorin-p1",
+          "mediaUrl": "/demo/assets/img/c-997.webp",
+          "thumbnailUrl": "/demo/assets/img/c-997.webp",
+          "caption": "Portofoliu Sorin Neagu · lifestyle"
+        },
+        {
+          "clipId": "sorin-p2",
+          "mediaUrl": "/demo/assets/img/c-550.webp",
+          "thumbnailUrl": "/demo/assets/img/c-550.webp",
+          "caption": "Portofoliu Sorin Neagu · lifestyle"
+        },
+        {
+          "clipId": "sorin-p3",
+          "mediaUrl": "/demo/assets/img/c-903.webp",
+          "thumbnailUrl": "/demo/assets/img/c-903.webp",
+          "caption": "Portofoliu Sorin Neagu · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "larisa",
+      "displayName": "Larisa Toma",
+      "handle": "larisa.mananca",
+      "location": "București",
+      "categories": [
+        "food"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 7900
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "larisa-1",
+          "mediaUrl": "/demo/assets/img/c-326.webp",
+          "thumbnailUrl": "/demo/assets/img/c-326.webp",
+          "caption": "Ce beau când e frig afară"
+        },
+        {
+          "clipId": "larisa-p1",
+          "mediaUrl": "/demo/assets/img/c-674.webp",
+          "thumbnailUrl": "/demo/assets/img/c-674.webp",
+          "caption": "Portofoliu Larisa Toma · food"
+        },
+        {
+          "clipId": "larisa-p2",
+          "mediaUrl": "/demo/assets/img/c-493.webp",
+          "thumbnailUrl": "/demo/assets/img/c-493.webp",
+          "caption": "Portofoliu Larisa Toma · food"
+        }
+      ]
+    },
+    {
+      "id": "darius",
+      "displayName": "Darius Florea",
+      "handle": "darius.antreneaza",
+      "location": "Constanța",
+      "categories": [
+        "sport"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": null
+        },
+        {
+          "platform": "shorts",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "darius-p1",
+          "mediaUrl": "/demo/assets/img/c-455.webp",
+          "thumbnailUrl": "/demo/assets/img/c-455.webp",
+          "caption": "Portofoliu Darius Florea · sport"
+        },
+        {
+          "clipId": "darius-p2",
+          "mediaUrl": "/demo/assets/img/c-662.webp",
+          "thumbnailUrl": "/demo/assets/img/c-662.webp",
+          "caption": "Portofoliu Darius Florea · sport"
+        },
+        {
+          "clipId": "darius-p3",
+          "mediaUrl": "/demo/assets/img/c-858.webp",
+          "thumbnailUrl": "/demo/assets/img/c-858.webp",
+          "caption": "Portofoliu Darius Florea · sport"
+        }
+      ]
+    },
+    {
+      "id": "irina",
+      "displayName": "Irina Lungu",
+      "handle": "irina.lungu",
+      "location": "Brașov",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 1450
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "irina-p1",
+          "mediaUrl": "/demo/assets/img/c-646.webp",
+          "thumbnailUrl": "/demo/assets/img/c-646.webp",
+          "caption": "Portofoliu Irina Lungu · lifestyle"
+        },
+        {
+          "clipId": "irina-p2",
+          "mediaUrl": "/demo/assets/img/c-777.webp",
+          "thumbnailUrl": "/demo/assets/img/c-777.webp",
+          "caption": "Portofoliu Irina Lungu · lifestyle"
+        },
+        {
+          "clipId": "irina-p3",
+          "mediaUrl": "/demo/assets/img/c-1012.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1012.webp",
+          "caption": "Portofoliu Irina Lungu · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "paula",
+      "displayName": "Paula Stoica",
+      "handle": "paula.pe.scena",
+      "location": "București",
+      "categories": [
+        "music"
+      ],
+      "avatarUrl": "/demo/assets/img/a-836.webp",
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 27300
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "paula-1",
+          "mediaUrl": "/demo/assets/img/c-158.webp",
+          "thumbnailUrl": "/demo/assets/img/c-158.webp",
+          "caption": "Câte piese recunoști după o secundă?"
+        },
+        {
+          "clipId": "paula-p1",
+          "mediaUrl": "/demo/assets/img/c-836.webp",
+          "thumbnailUrl": "/demo/assets/img/c-836.webp",
+          "caption": "Portofoliu Paula Stoica · music"
+        },
+        {
+          "clipId": "paula-p2",
+          "mediaUrl": "/demo/assets/img/c-452.webp",
+          "thumbnailUrl": "/demo/assets/img/c-452.webp",
+          "caption": "Portofoliu Paula Stoica · music"
+        }
+      ]
+    },
+    {
+      "id": "alexia",
+      "displayName": "Alexia Rusu",
+      "handle": "alexia.tinute",
+      "location": "Cluj",
+      "categories": [
+        "fashion"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": null
+        },
+        {
+          "platform": "reels",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "alexia-1",
+          "mediaUrl": "/demo/assets/img/c-817.webp",
+          "thumbnailUrl": "/demo/assets/img/c-817.webp",
+          "caption": "Ținuta zilei în 5 secunde"
+        },
+        {
+          "clipId": "alexia-p1",
+          "mediaUrl": "/demo/assets/img/c-758.webp",
+          "thumbnailUrl": "/demo/assets/img/c-758.webp",
+          "caption": "Portofoliu Alexia Rusu · fashion"
+        },
+        {
+          "clipId": "alexia-p2",
+          "mediaUrl": "/demo/assets/img/c-821.webp",
+          "thumbnailUrl": "/demo/assets/img/c-821.webp",
+          "caption": "Portofoliu Alexia Rusu · fashion"
+        }
+      ]
+    },
+    {
+      "id": "stefan",
+      "displayName": "Ștefan Barbu",
+      "handle": "stefan.gateste",
+      "location": "Timișoara",
+      "categories": [
+        "food"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": null
+        },
+        {
+          "platform": "shorts",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "stefan-p1",
+          "mediaUrl": "/demo/assets/img/c-999.webp",
+          "thumbnailUrl": "/demo/assets/img/c-999.webp",
+          "caption": "Portofoliu Ștefan Barbu · food"
+        },
+        {
+          "clipId": "stefan-p2",
+          "mediaUrl": "/demo/assets/img/c-835.webp",
+          "thumbnailUrl": "/demo/assets/img/c-835.webp",
+          "caption": "Portofoliu Ștefan Barbu · food"
+        },
+        {
+          "clipId": "stefan-p3",
+          "mediaUrl": "/demo/assets/img/c-102.webp",
+          "thumbnailUrl": "/demo/assets/img/c-102.webp",
+          "caption": "Portofoliu Ștefan Barbu · food"
+        }
+      ]
+    },
+    {
+      "id": "diana",
+      "displayName": "Diana Sava",
+      "handle": "diana.dimineata",
+      "location": "Sibiu",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 2900
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "diana-p1",
+          "mediaUrl": "/demo/assets/img/c-42.webp",
+          "thumbnailUrl": "/demo/assets/img/c-42.webp",
+          "caption": "Portofoliu Diana Sava · lifestyle"
+        },
+        {
+          "clipId": "diana-p2",
+          "mediaUrl": "/demo/assets/img/c-225.webp",
+          "thumbnailUrl": "/demo/assets/img/c-225.webp",
+          "caption": "Portofoliu Diana Sava · lifestyle"
+        },
+        {
+          "clipId": "diana-p3",
+          "mediaUrl": "/demo/assets/img/c-305.webp",
+          "thumbnailUrl": "/demo/assets/img/c-305.webp",
+          "caption": "Portofoliu Diana Sava · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "tudor",
+      "displayName": "Tudor Cristea",
+      "handle": "tudor.testeaza",
+      "location": "Iași",
+      "categories": [
+        "tech"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "shorts",
+          "followers": null
+        },
+        {
+          "platform": "tiktok",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "tudor-p1",
+          "mediaUrl": "/demo/assets/img/c-1079.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1079.webp",
+          "caption": "Portofoliu Tudor Cristea · tech"
+        },
+        {
+          "clipId": "tudor-p2",
+          "mediaUrl": "/demo/assets/img/c-454.webp",
+          "thumbnailUrl": "/demo/assets/img/c-454.webp",
+          "caption": "Portofoliu Tudor Cristea · tech"
+        },
+        {
+          "clipId": "tudor-p3",
+          "mediaUrl": "/demo/assets/img/c-91.webp",
+          "thumbnailUrl": "/demo/assets/img/c-91.webp",
+          "caption": "Portofoliu Tudor Cristea · tech"
+        }
+      ]
+    },
+    {
+      "id": "roxana",
+      "displayName": "Roxana Moldovan",
+      "handle": "roxi.rade",
+      "location": "Craiova",
+      "categories": [
+        "comedy"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": null
+        },
+        {
+          "platform": "tiktok",
+          "followers": null
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "roxana-1",
+          "mediaUrl": "/demo/assets/img/c-1025.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1025.webp",
+          "caption": "Eu pe 2 ianuarie, după doar un pahar"
+        },
+        {
+          "clipId": "roxana-p1",
+          "mediaUrl": "/demo/assets/img/c-656.webp",
+          "thumbnailUrl": "/demo/assets/img/c-656.webp",
+          "caption": "Portofoliu Roxana Moldovan · comedy"
+        },
+        {
+          "clipId": "roxana-p2",
+          "mediaUrl": "/demo/assets/img/c-669.webp",
+          "thumbnailUrl": "/demo/assets/img/c-669.webp",
+          "caption": "Portofoliu Roxana Moldovan · comedy"
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "displayName": "Gabriel Dumitru",
+      "handle": "gabi.noaptea",
+      "location": "București",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 11200
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "gabriel-p1",
+          "mediaUrl": "/demo/assets/img/c-195.webp",
+          "thumbnailUrl": "/demo/assets/img/c-195.webp",
+          "caption": "Portofoliu Gabriel Dumitru · lifestyle"
+        },
+        {
+          "clipId": "gabriel-p2",
+          "mediaUrl": "/demo/assets/img/c-351.webp",
+          "thumbnailUrl": "/demo/assets/img/c-351.webp",
+          "caption": "Portofoliu Gabriel Dumitru · lifestyle"
+        },
+        {
+          "clipId": "gabriel-p3",
+          "mediaUrl": "/demo/assets/img/c-828.webp",
+          "thumbnailUrl": "/demo/assets/img/c-828.webp",
+          "caption": "Portofoliu Gabriel Dumitru · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "carmen",
+      "displayName": "Carmen Vasile",
+      "handle": "carmen.vasile",
+      "location": "Arad",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "reels",
+          "followers": 640
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "carmen-p1",
+          "mediaUrl": "/demo/assets/img/c-633.webp",
+          "thumbnailUrl": "/demo/assets/img/c-633.webp",
+          "caption": "Portofoliu Carmen Vasile · lifestyle"
+        },
+        {
+          "clipId": "carmen-p2",
+          "mediaUrl": "/demo/assets/img/c-1011.webp",
+          "thumbnailUrl": "/demo/assets/img/c-1011.webp",
+          "caption": "Portofoliu Carmen Vasile · lifestyle"
+        },
+        {
+          "clipId": "carmen-p3",
+          "mediaUrl": "/demo/assets/img/c-680.webp",
+          "thumbnailUrl": "/demo/assets/img/c-680.webp",
+          "caption": "Portofoliu Carmen Vasile · lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "ilinca",
+      "displayName": "Ilinca Pavel",
+      "handle": "ilinca.zilnic",
+      "location": "Galați",
+      "categories": [
+        "lifestyle"
+      ],
+      "avatarUrl": null,
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 5200
+        }
+      ],
+      "portfolio": [
+        {
+          "clipId": "ilinca-p1",
+          "mediaUrl": "/demo/assets/img/c-839.webp",
+          "thumbnailUrl": "/demo/assets/img/c-839.webp",
+          "caption": "Portofoliu Ilinca Pavel · lifestyle"
+        },
+        {
+          "clipId": "ilinca-p2",
+          "mediaUrl": "/demo/assets/img/c-602.webp",
+          "thumbnailUrl": "/demo/assets/img/c-602.webp",
+          "caption": "Portofoliu Ilinca Pavel · lifestyle"
+        },
+        {
+          "clipId": "ilinca-p3",
+          "mediaUrl": "/demo/assets/img/c-832.webp",
+          "thumbnailUrl": "/demo/assets/img/c-832.webp",
+          "caption": "Portofoliu Ilinca Pavel · lifestyle"
+        }
+      ]
+    }
+  ]
+}

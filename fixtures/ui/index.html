@@ -1,0 +1,27 @@
+<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ROI · Test integrare</title><style>*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:#172823;background:#f4f6f2;max-width:760px;margin:auto;padding:28px}textarea,button{font:inherit;padding:.45rem}textarea{width:100%}button{margin:4px}article{background:white;border-radius:12px;padding:18px;margin:12px 0}img{width:150px;max-height:160px;object-fit:cover}small{display:block;color:#465b50}</style><h1>ROI · Test integrare</h1><p>Interfață de verificare API. Catalogul implicit este sintetic; modul real necesită configurarea ROI_DATA_DIR și ROI_CATALOG.</p><label>Descriere campanie<textarea id="brief"></textarea></label><button id="start" disabled>Creează campania</button><p id="status" role="status"></p><article id="card" hidden><img id="photo" alt="Mostră de portofoliu"><video id="video" controls playsinline preload="metadata" hidden style="width:240px;max-height:420px"></video><h2 id="creator"></h2><p id="caption"></p><div id="actions"></div></article><section id="rank"></section><script type="module">
+import {getClips,createCampaign,sendVote} from '/demo/client.js';
+const el=id=>document.getElementById(id);
+let clips,creators,brief,campaignId,next,busy=false;
+function lock(on){busy=on;el('start').disabled=on;for(const b of el('actions').children)b.disabled=on}
+function show(id){
+ el('video').pause();el('video').removeAttribute('src');el('video').load();next=id;el('card').hidden=!id;if(!id){el('status').textContent='Deck epuizat.';return}
+ const c=creators.get(clips.get(id).creatorId),p=c.portfolio.find(p=>p.clipId===id);
+ const real=p.mediaUrl.startsWith('/media/clips/');el('photo').hidden=real;el('video').hidden=!real;if(real)el('video').src=p.mediaUrl;else el('photo').src=p.thumbnailUrl;el('creator').textContent=c.displayName+' · '+c.categories.join(' / ');
+ el('caption').textContent=p.caption;el('status').textContent=id;
+}
+async function run(action){if(busy)return;lock(true);try{await action()}catch(e){el('status').textContent=e.message}finally{lock(false)}}
+for(const v of ['pass','like','super']){
+ const b=document.createElement('button');b.textContent=v;b.onclick=()=>run(async()=>{
+ const r=await sendVote(campaignId,next,v);show(r.nextClipId);
+ el('rank').replaceChildren();for(const row of r.creatorRanking){const c=creators.get(row.creatorId),p=document.createElement('p');
+ p.textContent=c.displayName+' · '+c.categories.join(' / ')+' · '+row.score.toFixed(2);
+ for(const id of row.supportingClipIds){const link=document.createElement('a');link.textContent=' '+id;link.href=c.portfolio.find(x=>x.clipId===id).mediaUrl;link.target='_blank';p.append(link)}el('rank').append(p)}
+ });el('actions').append(b)
+}
+try{
+ const [catalog,profiles,defaults]=await Promise.all([getClips(),fetch('/demo/creators.json').then(r=>r.json()),fetch('/demo/brief.json').then(r=>r.json())]);
+ clips=new Map(catalog.clips.map(x=>[x.id,x]));creators=new Map(profiles.creators.map(x=>[x.id,x]));brief=defaults;
+ el('brief').value=brief.description;el('start').disabled=false;
+ el('start').onclick=()=>run(async()=>{const r=await createCampaign({...brief,description:el('brief').value});campaignId=r.campaignId;el('rank').replaceChildren();show(r.nextClipId)});
+}catch(e){el('status').textContent=e.message}
+</script></html>

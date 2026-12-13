@@ -1,0 +1,32 @@
+{
+  "brandId": "racoare",
+  "title": "Revelion cu Răcoare",
+  "description": "Filmează-ți pregătirile de Revelion cu o doză de Răcoare",
+  "categories": [
+    "food",
+    "lifestyle"
+  ],
+  "platforms": [
+    "tiktok",
+    "reels",
+    "shorts"
+  ],
+  "deliverable": {
+    "format": "video_vertical",
+    "countPerCreator": 1
+  },
+  "paidSlots": 30000,
+  "feePerCreator": {
+    "amountMinor": 400,
+    "currency": "EUR"
+  },
+  "deliveryDeadline": "2026-12-31T23:59:59+02:00",
+  "terms": {
+    "publishOnCreatorAccount": true,
+    "organicRepostDays": 0,
+    "paidAdsDays": 90,
+    "rawFilesIncluded": false,
+    "revisionRounds": 1,
+    "paymentDueDaysAfterApproval": 7
+  }
+}

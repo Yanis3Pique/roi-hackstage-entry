@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "ioana-1",
+    "creatorId": "ioana",
+    "categories": [
+      "lifestyle",
+      "food"
+    ],
+    "caption": "Testez băutura asta de trei zile. Verdictul:",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 1,
+      "handheld": 1,
+      "humor": 0.6666666666666666,
+      "productEarly": 1,
+      "fastCuts": 0.1111111111111111,
+      "polished": 0,
+      "textOnScreen": 0.2222222222222222
+    },
+    "swipable": true
+  },
+  {
+    "id": "ioana-2",
+    "creatorId": "ioana",
+    "categories": [
+      "lifestyle",
+      "food"
+    ],
+    "caption": "POV: vrei să filmezi apusul, dar ți-e sete",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.6666666666666666,
+      "naturalLight": 1,
+      "handheld": 1,
+      "humor": 0.7777777777777778,
+      "productEarly": 0.8888888888888888,
+      "fastCuts": 0.2222222222222222,
+      "polished": 0.1111111111111111,
+      "textOnScreen": 0.2222222222222222
+    },
+    "swipable": true
+  },
+  {
+    "id": "ioana-p1",
+    "creatorId": "ioana",
+    "categories": [
+      "lifestyle",
+      "food"
+    ],
+    "caption": "Portofoliu Ioana Pop · lifestyle, food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.919713355526328,
+      "handheld": 0.9010684426873923,
+      "humor": 0.7292641264262298,
+      "productEarly": 0.9477091359719634,
+      "fastCuts": 0.12225932865507072,
+      "polished": 0,
+      "textOnScreen": 0.2662330909839107
+    },
+    "swipable": false
+  },
+  {
+    "id": "andrei-1",
+    "creatorId": "andrei",
+    "categories": [
+      "food"
+    ],
+    "caption": "Am testat cea mai scumpă cafea din oraș",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.2222222222222222,
+      "handheld": 0.6666666666666666,
+      "humor": 0.4444444444444444,
+      "productEarly": 0.7777777777777778,
+      "fastCuts": 0.6666666666666666,
+      "polished": 0.4444444444444444,
+      "textOnScreen": 0.8888888888888888
+    },
+    "swipable": true
+  },
+  {
+    "id": "andrei-p1",
+    "creatorId": "andrei",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Andrei Munteanu · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.9006034446507692,
+      "naturalLight": 0.11781891862137449,
+      "handheld": 0.5731530480707685,
+      "humor": 0.3421943724196818,
+      "productEarly": 0.6885372403988408,
+      "fastCuts": 0.6367356279368201,
+      "polished": 0.32520435532968905,
+      "textOnScreen": 0.886095928893321
+    },
+    "swipable": false
+  },
+  {
+    "id": "andrei-p2",
+    "creatorId": "andrei",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Andrei Munteanu · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.929639418721199,
+      "naturalLight": 0.14200256910382045,
+      "handheld": 0.6962029116104046,
+      "humor": 0.5160221928958263,
+      "productEarly": 0.8556665265539454,
+      "fastCuts": 0.6361646517987052,
+      "polished": 0.4515272297379043,
+      "textOnScreen": 0.8098293251440757
+    },
+    "swipable": false
+  },
+  {
+    "id": "maria-1",
+    "creatorId": "maria",
+    "categories": [
+      "food"
+    ],
+    "caption": "Cafeaua perfectă în 3 pași",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0,
+      "naturalLight": 0.2222222222222222,
+      "handheld": 0,
+      "humor": 0,
+      "productEarly": 0.8888888888888888,
+      "fastCuts": 0.4444444444444444,
+      "polished": 1,
+      "textOnScreen": 0.8888888888888888
+    },
+    "swipable": true
+  },
+  {
+    "id": "maria-2",
+    "creatorId": "maria",
+    "categories": [
+      "food"
+    ],
+    "caption": "Toast cu fructe pentru Revelion. Rețeta e în descriere",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0,
+      "naturalLight": 0.3333333333333333,
+      "handheld": 0.1111111111111111,
+      "humor": 0,
+      "productEarly": 1,
+      "fastCuts": 0.6666666666666666,
+      "polished": 1,
+      "textOnScreen": 1
+    },
+    "swipable": true
+  },
+  {
+    "id": "maria-p1",
+    "creatorId": "maria",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Maria Stan · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.11291650481522082,
+      "naturalLight": 0.1720349668359591,
+      "handheld": 0.13750187086976237,
+      "humor": 0,
+      "productEarly": 0.9170198181354337,
+      "fastCuts": 0.4688536409330037,
+      "polished": 0.9683113298751413,
+      "textOnScreen": 0.998588764992439
+    },
+    "swipable": false
+  },
+  {
+    "id": "radu-1",
+    "creatorId": "radu",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Bucureștiul în 15 secunde",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.1111111111111111,
+      "naturalLight": 0.3333333333333333,
+      "handheld": 0.7777777777777778,
+      "humor": 0.5555555555555556,
+      "productEarly": 0.3333333333333333,
+      "fastCuts": 1,
+      "polished": 0.4444444444444444,
+      "textOnScreen": 1
+    },
+    "swipable": true
+  },
+  {
+    "id": "radu-p1",
+    "creatorId": "radu",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Radu Ene · travel, lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.007783590360648102,
+      "naturalLight": 0.38617579403643804,
+      "handheld": 0.6786706321665811,
+      "humor": 0.5690348434593114,
+      "productEarly": 0.37592795248453814,
+      "fastCuts": 0.955543977804482,
+      "polished": 0.45015593311231994,
+      "textOnScreen": 0.9674981480278074
+    },
+    "swipable": false
+  },
+  {
+    "id": "radu-p2",
+    "creatorId": "radu",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Radu Ene · travel, lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.2202223675056464,
+      "naturalLight": 0.2869430095640321,
+      "handheld": 0.7498164857344495,
+      "humor": 0.5309965526084933,
+      "productEarly": 0.27878222686549026,
+      "fastCuts": 1,
+      "polished": 0.39433647057455445,
+      "textOnScreen": 0.9380641735903918
+    },
+    "swipable": false
+  },
+  {
+    "id": "elena-1",
+    "creatorId": "elena",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Seri lente de decembrie",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.1111111111111111,
+      "naturalLight": 1,
+      "handheld": 0.4444444444444444,
+      "humor": 0.1111111111111111,
+      "productEarly": 0.2222222222222222,
+      "fastCuts": 0.1111111111111111,
+      "polished": 0.7777777777777778,
+      "textOnScreen": 0.2222222222222222
+    },
+    "swipable": true
+  },
+  {
+    "id": "elena-p1",
+    "creatorId": "elena",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Elena Dobre · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.21875574785388177,
+      "naturalLight": 1,
+      "handheld": 0.5479009443562891,
+      "humor": 0.02211909269086189,
+      "productEarly": 0.22156934639645945,
+      "fastCuts": 0.21522261512569255,
+      "polished": 0.735107511671053,
+      "textOnScreen": 0.19993322618512643
+    },
+    "swipable": false
+  },
+  {
+    "id": "elena-p2",
+    "creatorId": "elena",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Elena Dobre · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.21418729859507746,
+      "naturalLight": 1,
+      "handheld": 0.40667251041572955,
+      "humor": 0.21236460491187042,
+      "productEarly": 0.22952385571060907,
+      "fastCuts": 0.1911411775379545,
+      "polished": 0.801139019669758,
+      "textOnScreen": 0.16723107243163718
+    },
+    "swipable": false
+  },
+  {
+    "id": "bianca-1",
+    "creatorId": "bianca",
+    "categories": [
+      "food",
+      "comedy"
+    ],
+    "caption": "Când copilul îți face recenzia la gustări",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.8888888888888888,
+      "handheld": 1,
+      "humor": 1,
+      "productEarly": 0.6666666666666666,
+      "fastCuts": 0.3333333333333333,
+      "polished": 0.1111111111111111,
+      "textOnScreen": 0.2222222222222222
+    },
+    "swipable": true
+  },
+  {
+    "id": "bianca-p1",
+    "creatorId": "bianca",
+    "categories": [
+      "food",
+      "comedy"
+    ],
+    "caption": "Portofoliu Bianca Marin · food, comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.9355119620718889,
+      "handheld": 1,
+      "humor": 1,
+      "productEarly": 0.6235337347040574,
+      "fastCuts": 0.24793495822076994,
+      "polished": 0.20430507593891686,
+      "textOnScreen": 0.1817467233745588
+    },
+    "swipable": false
+  },
+  {
+    "id": "bianca-p2",
+    "creatorId": "bianca",
+    "categories": [
+      "food",
+      "comedy"
+    ],
+    "caption": "Portofoliu Bianca Marin · food, comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.8014778761648469,
+      "handheld": 0.9306152895092964,
+      "humor": 0.9489039106108248,
+      "productEarly": 0.5482763227137426,
+      "fastCuts": 0.27659762350221473,
+      "polished": 0.2165157862111098,
+      "textOnScreen": 0.2663366426920725
+    },
+    "swipable": false
+  },
+  {
+    "id": "vlad-p1",
+    "creatorId": "vlad",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Vlad Ionescu · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.9405058321439557,
+      "naturalLight": 0.22579357598183883,
+      "handheld": 0.7243714591177801,
+      "humor": 0.500530185415927,
+      "productEarly": 0.8019253079013692,
+      "fastCuts": 0.3357949195471075,
+      "polished": 0.5272043836447928,
+      "textOnScreen": 0.9036901074730688
+    },
+    "swipable": false
+  },
+  {
+    "id": "vlad-p2",
+    "creatorId": "vlad",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Vlad Ionescu · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.903006593276643,
+      "naturalLight": 0.17751099068878423,
+      "handheld": 0.679067608534048,
+      "humor": 0.4914570282544527,
+      "productEarly": 0.8001692221851813,
+      "fastCuts": 0.45717481963750384,
+      "polished": 0.5949400066542957,
+      "textOnScreen": 0.9924885323167675
+    },
+    "swipable": false
+  },
+  {
+    "id": "vlad-p3",
+    "creatorId": "vlad",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Vlad Ionescu · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8334135658376747,
+      "naturalLight": 0.25142715925557746,
+      "handheld": 0.5492218977274994,
+      "humor": 0.6339679146702919,
+      "productEarly": 0.7367313821965622,
+      "fastCuts": 0.47014772536646987,
+      "polished": 0.5104001461300586,
+      "textOnScreen": 0.940110513706588
+    },
+    "swipable": false
+  },
+  {
+    "id": "ana-1",
+    "creatorId": "ana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Revelion acasă, varianta fără bani",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.5555555555555556,
+      "naturalLight": 0.7777777777777778,
+      "handheld": 1,
+      "humor": 0.6666666666666666,
+      "productEarly": 1,
+      "fastCuts": 0.2222222222222222,
+      "polished": 0.1111111111111111,
+      "textOnScreen": 0.1111111111111111
+    },
+    "swipable": true
+  },
+  {
+    "id": "ana-p1",
+    "creatorId": "ana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Ana Georgescu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.6175634324136707,
+      "naturalLight": 0.6722302045838701,
+      "handheld": 1,
+      "humor": 0.6747321249979238,
+      "productEarly": 0.975734292306006,
+      "fastCuts": 0.18893838288469444,
+      "polished": 0.17944217044032282,
+      "textOnScreen": 0.15903305345318383
+    },
+    "swipable": false
+  },
+  {
+    "id": "ana-p2",
+    "creatorId": "ana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Ana Georgescu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.4384424496400688,
+      "naturalLight": 0.6586706608513163,
+      "handheld": 0.9513918169401586,
+      "humor": 0.7484061674276987,
+      "productEarly": 1,
+      "fastCuts": 0.1042558204030825,
+      "polished": 0.2212485023318893,
+      "textOnScreen": 0.1524748383379645
+    },
+    "swipable": false
+  },
+  {
+    "id": "cristina-1",
+    "creatorId": "cristina",
+    "categories": [
+      "beauty"
+    ],
+    "caption": "Rutina mea de seară, pas cu pas",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8888888888888888,
+      "naturalLight": 0.1111111111111111,
+      "handheld": 0.1111111111111111,
+      "humor": 0.1111111111111111,
+      "productEarly": 0.7777777777777778,
+      "fastCuts": 0.4444444444444444,
+      "polished": 1,
+      "textOnScreen": 0.7777777777777778
+    },
+    "swipable": true
+  },
+  {
+    "id": "cristina-p1",
+    "creatorId": "cristina",
+    "categories": [
+      "beauty"
+    ],
+    "caption": "Portofoliu Cristina Matei · beauty",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.14791106556645697,
+      "handheld": 0.12705293997294373,
+      "humor": 0.1487867171793348,
+      "productEarly": 0.7842235929684507,
+      "fastCuts": 0.3665284050297406,
+      "polished": 0.9534671939350665,
+      "textOnScreen": 0.6930181252563166
+    },
+    "swipable": false
+  },
+  {
+    "id": "cristina-p2",
+    "creatorId": "cristina",
+    "categories": [
+      "beauty"
+    ],
+    "caption": "Portofoliu Cristina Matei · beauty",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.9694549827732973,
+      "naturalLight": 0.07148600814036196,
+      "handheld": 0.09616817259333199,
+      "humor": 0.05992128622821635,
+      "productEarly": 0.7217727758900987,
+      "fastCuts": 0.5078472798172798,
+      "polished": 1,
+      "textOnScreen": 0.8614271928535567
+    },
+    "swipable": false
+  },
+  {
+    "id": "mihai-p1",
+    "creatorId": "mihai",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Portofoliu Mihai Popa · comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8158242098035084,
+      "naturalLight": 0.6699962526332173,
+      "handheld": 0.6287767927224437,
+      "humor": 0.9502795882336795,
+      "productEarly": 0.5993859957593183,
+      "fastCuts": 0.964589048874461,
+      "polished": 0.4978857919159863,
+      "textOnScreen": 0.7715640435719656
+    },
+    "swipable": false
+  },
+  {
+    "id": "mihai-p2",
+    "creatorId": "mihai",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Portofoliu Mihai Popa · comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8780953327359424,
+      "naturalLight": 0.6306246170173917,
+      "handheld": 0.7323925208548705,
+      "humor": 1,
+      "productEarly": 0.7457062544922034,
+      "fastCuts": 0.8796489791282349,
+      "polished": 0.6359416570659313,
+      "textOnScreen": 0.8312792337106334
+    },
+    "swipable": false
+  },
+  {
+    "id": "mihai-p3",
+    "creatorId": "mihai",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Portofoliu Mihai Popa · comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.6727843331524895,
+      "naturalLight": 0.5734962045173678,
+      "handheld": 0.6466758670533697,
+      "humor": 1,
+      "productEarly": 0.6961261822159092,
+      "fastCuts": 0.8065397294507258,
+      "polished": 0.44014054745021797,
+      "textOnScreen": 0.7254295863935517
+    },
+    "swipable": false
+  },
+  {
+    "id": "teodora-p1",
+    "creatorId": "teodora",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Teodora Ilie · travel, lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.7496509188951718,
+      "naturalLight": 0.7838100260206394,
+      "handheld": 0.9202581457503968,
+      "humor": 0.8038186340944634,
+      "productEarly": 0.3429499695305195,
+      "fastCuts": 0.19723351340947878,
+      "polished": 0.3336644418102999,
+      "textOnScreen": 0.19724988019300832
+    },
+    "swipable": false
+  },
+  {
+    "id": "teodora-p2",
+    "creatorId": "teodora",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Teodora Ilie · travel, lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.756733390370177,
+      "naturalLight": 0.9678130350530975,
+      "handheld": 0.9350499530219369,
+      "humor": 0.8271360982002484,
+      "productEarly": 0.5133105208207336,
+      "fastCuts": 0.1342661757974161,
+      "polished": 0.350648380399992,
+      "textOnScreen": 0.1192810833474828
+    },
+    "swipable": false
+  },
+  {
+    "id": "teodora-p3",
+    "creatorId": "teodora",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Teodora Ilie · travel, lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8391193084211813,
+      "naturalLight": 0.8244170227915876,
+      "handheld": 1,
+      "humor": 0.887622745351659,
+      "productEarly": 0.4147440091934469,
+      "fastCuts": 0.16156590065194498,
+      "polished": 0.4043398735796412,
+      "textOnScreen": 0.2727715708522333
+    },
+    "swipable": false
+  },
+  {
+    "id": "sorin-p1",
+    "creatorId": "sorin",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Sorin Neagu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0,
+      "naturalLight": 0.9935710622742772,
+      "handheld": 0.4348502389465769,
+      "humor": 0.11074470006964272,
+      "productEarly": 0.20116826581044328,
+      "fastCuts": 0.2874276820508142,
+      "polished": 0.8483074441262417,
+      "textOnScreen": 0.32588052088808683
+    },
+    "swipable": false
+  },
+  {
+    "id": "sorin-p2",
+    "creatorId": "sorin",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Sorin Neagu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.0745326123945415,
+      "naturalLight": 0.9844777436740696,
+      "handheld": 0.36562305442367987,
+      "humor": 0.1900219148500926,
+      "productEarly": 0.23107185878066552,
+      "fastCuts": 0.3342743841869136,
+      "polished": 0.9467404513702624,
+      "textOnScreen": 0.38021174701344634
+    },
+    "swipable": false
+  },
+  {
+    "id": "sorin-p3",
+    "creatorId": "sorin",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Sorin Neagu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0,
+      "naturalLight": 0.9736366739869118,
+      "handheld": 0.4239682679747542,
+      "humor": 0.1634684208325214,
+      "productEarly": 0.14443623641712797,
+      "fastCuts": 0.3427744984005888,
+      "polished": 0.7928303262301617,
+      "textOnScreen": 0.5591211110953656
+    },
+    "swipable": false
+  },
+  {
+    "id": "larisa-1",
+    "creatorId": "larisa",
+    "categories": [
+      "food"
+    ],
+    "caption": "Ce beau când e frig afară",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.4444444444444444,
+      "naturalLight": 1,
+      "handheld": 1,
+      "humor": 0.4444444444444444,
+      "productEarly": 1,
+      "fastCuts": 0.1111111111111111,
+      "polished": 0.1111111111111111,
+      "textOnScreen": 0.2222222222222222
+    },
+    "swipable": true
+  },
+  {
+    "id": "larisa-p1",
+    "creatorId": "larisa",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Larisa Toma · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.49992322424840596,
+      "naturalLight": 1,
+      "handheld": 0.9417001664079726,
+      "humor": 0.37493994035240674,
+      "productEarly": 0.8914208350330591,
+      "fastCuts": 0.2181015041574008,
+      "polished": 0.04768909464693731,
+      "textOnScreen": 0.34207186412273183
+    },
+    "swipable": false
+  },
+  {
+    "id": "larisa-p2",
+    "creatorId": "larisa",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Larisa Toma · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.5235768405016925,
+      "naturalLight": 1,
+      "handheld": 0.895604679826647,
+      "humor": 0.3794576420490112,
+      "productEarly": 1,
+      "fastCuts": 0.1755044784500367,
+      "polished": 0.06017491747728652,
+      "textOnScreen": 0.1652728640495075
+    },
+    "swipable": false
+  },
+  {
+    "id": "darius-p1",
+    "creatorId": "darius",
+    "categories": [
+      "sport"
+    ],
+    "caption": "Portofoliu Darius Florea · sport",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.6629884037892851,
+      "naturalLight": 0.385498846390595,
+      "handheld": 0.7203584227131473,
+      "humor": 0.4492016156059172,
+      "productEarly": 0.1488330469859971,
+      "fastCuts": 1,
+      "polished": 0.6792949783305327,
+      "textOnScreen": 0.9273052788981132
+    },
+    "swipable": false
+  },
+  {
+    "id": "darius-p2",
+    "creatorId": "darius",
+    "categories": [
+      "sport"
+    ],
+    "caption": "Portofoliu Darius Florea · sport",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.653604318867955,
+      "naturalLight": 0.24497564186652498,
+      "handheld": 0.7196015842983292,
+      "humor": 0.48766338898282907,
+      "productEarly": 0.26540684845505486,
+      "fastCuts": 1,
+      "polished": 0.7667291401388744,
+      "textOnScreen": 0.9506851688482695
+    },
+    "swipable": false
+  },
+  {
+    "id": "darius-p3",
+    "creatorId": "darius",
+    "categories": [
+      "sport"
+    ],
+    "caption": "Portofoliu Darius Florea · sport",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.5352901058416399,
+      "naturalLight": 0.4390796860431631,
+      "handheld": 0.74955837731974,
+      "humor": 0.4369129512314167,
+      "productEarly": 0.10721314292608035,
+      "fastCuts": 0.9018235452100635,
+      "polished": 0.561517572167019,
+      "textOnScreen": 0.8124313382887177
+    },
+    "swipable": false
+  },
+  {
+    "id": "irina-p1",
+    "creatorId": "irina",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Irina Lungu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.7409969212652908,
+      "naturalLight": 0.8827450596541166,
+      "handheld": 0.8942136939325266,
+      "humor": 0.6634889143850241,
+      "productEarly": 0.8316188050703042,
+      "fastCuts": 0.18243904537624783,
+      "polished": 0.1884707666105694,
+      "textOnScreen": 0.16519904965741766
+    },
+    "swipable": false
+  },
+  {
+    "id": "irina-p2",
+    "creatorId": "irina",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Irina Lungu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8297336938025223,
+      "naturalLight": 0.9795879000611604,
+      "handheld": 0.8311161756412022,
+      "humor": 0.4959296884532604,
+      "productEarly": 0.9120085272275739,
+      "fastCuts": 0.15119230209953255,
+      "polished": 0.13471665675855343,
+      "textOnScreen": 0.2830779037831558
+    },
+    "swipable": false
+  },
+  {
+    "id": "irina-p3",
+    "creatorId": "irina",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Irina Lungu · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.7261476486155557,
+      "naturalLight": 0.881151328831911,
+      "handheld": 0.868138678845846,
+      "humor": 0.6411396011668775,
+      "productEarly": 0.8587935673155718,
+      "fastCuts": 0.1993862146242625,
+      "polished": 0.21796314955792492,
+      "textOnScreen": 0.28508283836974035
+    },
+    "swipable": false
+  },
+  {
+    "id": "paula-1",
+    "creatorId": "paula",
+    "categories": [
+      "music"
+    ],
+    "caption": "Câte piese recunoști după o secundă?",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.2222222222222222,
+      "naturalLight": 0.1111111111111111,
+      "handheld": 0.6666666666666666,
+      "humor": 0.6666666666666666,
+      "productEarly": 0.2222222222222222,
+      "fastCuts": 1,
+      "polished": 0.3333333333333333,
+      "textOnScreen": 0.8888888888888888
+    },
+    "swipable": true
+  },
+  {
+    "id": "paula-p1",
+    "creatorId": "paula",
+    "categories": [
+      "music"
+    ],
+    "caption": "Portofoliu Paula Stoica · music",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.33455124274103176,
+      "naturalLight": 0.021278755712426364,
+      "handheld": 0.6151061475339035,
+      "humor": 0.6198065108495454,
+      "productEarly": 0.2176657355038656,
+      "fastCuts": 1,
+      "polished": 0.3815479529586931,
+      "textOnScreen": 0.8831313205406897
+    },
+    "swipable": false
+  },
+  {
+    "id": "paula-p2",
+    "creatorId": "paula",
+    "categories": [
+      "music"
+    ],
+    "caption": "Portofoliu Paula Stoica · music",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.2860326289219989,
+      "naturalLight": 0.16993174844524925,
+      "handheld": 0.7831155848751465,
+      "humor": 0.6561940145368377,
+      "productEarly": 0.14375090960620177,
+      "fastCuts": 1,
+      "polished": 0.4436899508287509,
+      "textOnScreen": 1
+    },
+    "swipable": false
+  },
+  {
+    "id": "alexia-1",
+    "creatorId": "alexia",
+    "categories": [
+      "fashion"
+    ],
+    "caption": "Ținuta zilei în 5 secunde",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.1111111111111111,
+      "naturalLight": 0.6666666666666666,
+      "handheld": 0.8888888888888888,
+      "humor": 0.3333333333333333,
+      "productEarly": 0.7777777777777778,
+      "fastCuts": 0.8888888888888888,
+      "polished": 0.5555555555555556,
+      "textOnScreen": 1
+    },
+    "swipable": true
+  },
+  {
+    "id": "alexia-p1",
+    "creatorId": "alexia",
+    "categories": [
+      "fashion"
+    ],
+    "caption": "Portofoliu Alexia Rusu · fashion",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.15054880769095486,
+      "naturalLight": 0.7191921147393683,
+      "handheld": 0.9728600215808384,
+      "humor": 0.4047335817975302,
+      "productEarly": 0.8299690583700108,
+      "fastCuts": 0.7739186500468187,
+      "polished": 0.6055395676713023,
+      "textOnScreen": 1
+    },
+    "swipable": false
+  },
+  {
+    "id": "alexia-p2",
+    "creatorId": "alexia",
+    "categories": [
+      "fashion"
+    ],
+    "caption": "Portofoliu Alexia Rusu · fashion",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.054472655608422224,
+      "naturalLight": 0.7652552297400931,
+      "handheld": 0.8421576014243893,
+      "humor": 0.33445391086240606,
+      "productEarly": 0.8788686447197365,
+      "fastCuts": 0.7848090521515243,
+      "polished": 0.5023330298024747,
+      "textOnScreen": 0.9314242702350021
+    },
+    "swipable": false
+  },
+  {
+    "id": "stefan-p1",
+    "creatorId": "stefan",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Ștefan Barbu · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.7807134878531926,
+      "naturalLight": 0.8535746723579036,
+      "handheld": 0.9857715782047145,
+      "humor": 0.653531394811968,
+      "productEarly": 0.8846412364662521,
+      "fastCuts": 0.2641154069577654,
+      "polished": 0.2900513206070496,
+      "textOnScreen": 0.3816181207758685
+    },
+    "swipable": false
+  },
+  {
+    "id": "stefan-p2",
+    "creatorId": "stefan",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Ștefan Barbu · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.9633880900674395,
+      "naturalLight": 0.8143261353837119,
+      "handheld": 0.849806761805796,
+      "humor": 0.5863553156952063,
+      "productEarly": 0.8265379109502666,
+      "fastCuts": 0.39349897773315506,
+      "polished": 0.10729883218391073,
+      "textOnScreen": 0.24135470836733777
+    },
+    "swipable": false
+  },
+  {
+    "id": "stefan-p3",
+    "creatorId": "stefan",
+    "categories": [
+      "food"
+    ],
+    "caption": "Portofoliu Ștefan Barbu · food",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8929848367431097,
+      "naturalLight": 0.8520175838636027,
+      "handheld": 0.8569669803501003,
+      "humor": 0.6702853205675879,
+      "productEarly": 0.7961971774780088,
+      "fastCuts": 0.31402674327914915,
+      "polished": 0.17214521523772014,
+      "textOnScreen": 0.2149527682115634
+    },
+    "swipable": false
+  },
+  {
+    "id": "diana-p1",
+    "creatorId": "diana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Diana Sava · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.025580731808311413,
+      "naturalLight": 1,
+      "handheld": 0.4790835359361436,
+      "humor": 0.5631865832540724,
+      "productEarly": 0.121077511097408,
+      "fastCuts": 0.022283138605869474,
+      "polished": 0.7524904299692975,
+      "textOnScreen": 0.1250946986219949
+    },
+    "swipable": false
+  },
+  {
+    "id": "diana-p2",
+    "creatorId": "diana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Diana Sava · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.12927266077241964,
+      "naturalLight": 1,
+      "handheld": 0.3552242738049891,
+      "humor": 0.456029770537797,
+      "productEarly": 0.04868091720259851,
+      "fastCuts": 0.08909072154305048,
+      "polished": 0.8691902472058104,
+      "textOnScreen": 0.040493371087229904
+    },
+    "swipable": false
+  },
+  {
+    "id": "diana-p3",
+    "creatorId": "diana",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Diana Sava · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.15217172972030107,
+      "naturalLight": 1,
+      "handheld": 0.4969036355283525,
+      "humor": 0.4615966248843405,
+      "productEarly": 0.07251184021226234,
+      "fastCuts": 0.07399417732945746,
+      "polished": 0.7337652315178679,
+      "textOnScreen": 0.006222623839146554
+    },
+    "swipable": false
+  },
+  {
+    "id": "tudor-p1",
+    "creatorId": "tudor",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Tudor Cristea · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8898290737345815,
+      "naturalLight": 0.04985064403257436,
+      "handheld": 0.22870499652086032,
+      "humor": 0.5608872655447986,
+      "productEarly": 0.6999532144765059,
+      "fastCuts": 0.8719114172624217,
+      "polished": 0.8103432831064694,
+      "textOnScreen": 0.9123869531684451
+    },
+    "swipable": false
+  },
+  {
+    "id": "tudor-p2",
+    "creatorId": "tudor",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Tudor Cristea · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.11578328748337097,
+      "handheld": 0.12051485484672916,
+      "humor": 0.47979793571349644,
+      "productEarly": 0.5534249017635982,
+      "fastCuts": 0.8416821168342399,
+      "polished": 0.8354661437765591,
+      "textOnScreen": 0.9274125009857945
+    },
+    "swipable": false
+  },
+  {
+    "id": "tudor-p3",
+    "creatorId": "tudor",
+    "categories": [
+      "tech"
+    ],
+    "caption": "Portofoliu Tudor Cristea · tech",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 1,
+      "naturalLight": 0.03920683433405227,
+      "handheld": 0.1281839401854409,
+      "humor": 0.3491294333193865,
+      "productEarly": 0.7150957081156472,
+      "fastCuts": 0.6957292611131238,
+      "polished": 0.9113443372295134,
+      "textOnScreen": 0.9424624462322228
+    },
+    "swipable": false
+  },
+  {
+    "id": "roxana-1",
+    "creatorId": "roxana",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Eu pe 2 ianuarie, după doar un pahar",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.4444444444444444,
+      "naturalLight": 0.8888888888888888,
+      "handheld": 1,
+      "humor": 1,
+      "productEarly": 0.6666666666666666,
+      "fastCuts": 0.3333333333333333,
+      "polished": 0.1111111111111111,
+      "textOnScreen": 0.4444444444444444
+    },
+    "swipable": true
+  },
+  {
+    "id": "roxana-p1",
+    "creatorId": "roxana",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Portofoliu Roxana Moldovan · comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.5197306610685255,
+      "naturalLight": 0.8237014821254545,
+      "handheld": 1,
+      "humor": 1,
+      "productEarly": 0.5915584376330176,
+      "fastCuts": 0.28151367168252667,
+      "polished": 0.018426854620791147,
+      "textOnScreen": 0.5185702330660489
+    },
+    "swipable": false
+  },
+  {
+    "id": "roxana-p2",
+    "creatorId": "roxana",
+    "categories": [
+      "comedy"
+    ],
+    "caption": "Portofoliu Roxana Moldovan · comedy",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.4010886914324429,
+      "naturalLight": 0.8202174118616514,
+      "handheld": 1,
+      "humor": 0.8800996631197632,
+      "productEarly": 0.6470948845955232,
+      "fastCuts": 0.2812662273397048,
+      "polished": 0,
+      "textOnScreen": 0.4730485552590754
+    },
+    "swipable": false
+  },
+  {
+    "id": "gabriel-p1",
+    "creatorId": "gabriel",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Gabriel Dumitru · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.11871591128615869,
+      "naturalLight": 0.2604229281594356,
+      "handheld": 0.46547793795872067,
+      "humor": 0.6544927178571621,
+      "productEarly": 0.5555425374996331,
+      "fastCuts": 1,
+      "polished": 0.47605043424707316,
+      "textOnScreen": 0.9780033374205231
+    },
+    "swipable": false
+  },
+  {
+    "id": "gabriel-p2",
+    "creatorId": "gabriel",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Gabriel Dumitru · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.28675235338716043,
+      "naturalLight": 0.33369281444077686,
+      "handheld": 0.6294078116636309,
+      "humor": 0.5967251353959242,
+      "productEarly": 0.4495287078660395,
+      "fastCuts": 0.9289960310980677,
+      "polished": 0.5425644492399361,
+      "textOnScreen": 0.9334593023359775
+    },
+    "swipable": false
+  },
+  {
+    "id": "gabriel-p3",
+    "creatorId": "gabriel",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Gabriel Dumitru · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.21624663777856362,
+      "naturalLight": 0.41666700144608815,
+      "handheld": 0.5042993421997461,
+      "humor": 0.6847894863473872,
+      "productEarly": 0.40542222176161075,
+      "fastCuts": 1,
+      "polished": 0.3360775020573702,
+      "textOnScreen": 0.9289123027026653
+    },
+    "swipable": false
+  },
+  {
+    "id": "carmen-p1",
+    "creatorId": "carmen",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Carmen Vasile · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.027188060759670202,
+      "naturalLight": 1,
+      "handheld": 1,
+      "humor": 0.1067838281041218,
+      "productEarly": 0.7613646639386813,
+      "fastCuts": 0.31637242563275825,
+      "polished": 0.11214060329107774,
+      "textOnScreen": 0.18158921902171438
+    },
+    "swipable": false
+  },
+  {
+    "id": "carmen-p2",
+    "creatorId": "carmen",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Carmen Vasile · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.009059516630238948,
+      "naturalLight": 0.9251744917221367,
+      "handheld": 1,
+      "humor": 0.2228145488558544,
+      "productEarly": 0.5496825406948725,
+      "fastCuts": 0.16182329431383147,
+      "polished": 0.33190094240216744,
+      "textOnScreen": 0.10550207126057809
+    },
+    "swipable": false
+  },
+  {
+    "id": "carmen-p3",
+    "creatorId": "carmen",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Carmen Vasile · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.2226506205006606,
+      "naturalLight": 0.9598993766307831,
+      "handheld": 1,
+      "humor": 0.3328994831649793,
+      "productEarly": 0.6634301873172322,
+      "fastCuts": 0.27981235241724384,
+      "polished": 0.14241566673128142,
+      "textOnScreen": 0.07390027375063962
+    },
+    "swipable": false
+  },
+  {
+    "id": "ilinca-p1",
+    "creatorId": "ilinca",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Ilinca Pavel · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.7815348863684468,
+      "naturalLight": 0.921399712972343,
+      "handheld": 0.9046692559205823,
+      "humor": 0.40062490350877245,
+      "productEarly": 0.6754813176538381,
+      "fastCuts": 0.2679224604947699,
+      "polished": 0.2956992881496747,
+      "textOnScreen": 0.4395222934107814
+    },
+    "swipable": false
+  },
+  {
+    "id": "ilinca-p2",
+    "creatorId": "ilinca",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Ilinca Pavel · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.8928680148058467,
+      "naturalLight": 1,
+      "handheld": 0.9632198742114835,
+      "humor": 0.2288176326577862,
+      "productEarly": 0.5014872351992462,
+      "fastCuts": 0.26878156941591036,
+      "polished": 0.2358203541797896,
+      "textOnScreen": 0.5564481254253123
+    },
+    "swipable": false
+  },
+  {
+    "id": "ilinca-p3",
+    "creatorId": "ilinca",
+    "categories": [
+      "lifestyle"
+    ],
+    "caption": "Portofoliu Ilinca Pavel · lifestyle",
+    "transcript": null,
+    "traits": {
+      "talksToCamera": 0.9209733356618218,
+      "naturalLight": 0.9909023907594383,
+      "handheld": 0.9681542505965464,
+      "humor": 0.2199354904082914,
+      "productEarly": 0.6506527823727164,
+      "fastCuts": 0.287872021312101,
+      "polished": 0.3921956959490974,
+      "textOnScreen": 0.5199054910946224
+    },
+    "swipable": false
+  }
+]

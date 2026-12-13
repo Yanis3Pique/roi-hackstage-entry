@@ -1,0 +1,744 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ROI · Frontend ↔ ML",
+    "version": "0.1.0",
+    "description": "Propunere de integrare pentru hackathon. Toate exemplele sunt sintetice. Creator este schema pentru catalogul frontend/seed; portofoliul furnizează URL-ul pentru fiecare clipId. URL-urile media relative se rezolvă față de originea catalogului media. Termenii sunt propunerea agenției: 0 zile = drept neacordat. Plata este per creator pentru toate livrabilele, în unități monetare minore. Oferta acceptată va păstra propria copie a termenilor."
+  },
+  "paths": {
+    "/api/clips": {
+      "get": {
+        "description": "Catalog de atribute ML. Join cu Creator.portfolio prin clip.id = portfolio[].clipId.",
+        "responses": {
+          "200": {
+            "description": "Succes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClipList"
+                },
+                "example": {
+                  "clips": [
+                    {
+                      "id": "clip-001",
+                      "creatorId": "creator-001",
+                      "traits": {
+                        "talksToCamera": 0.9,
+                        "naturalLight": 0.8,
+                        "handheld": 0.7,
+                        "humor": 0.2,
+                        "productEarly": 0.9,
+                        "fastCuts": 0.3,
+                        "polished": 0.4,
+                        "textOnScreen": 0.6
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/campaigns": {
+      "post": {
+        "description": "Creează campania și inițializează preferințele din brief. nextClipId este null dacă nu există clip eligibil.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Brief"
+              },
+              "example": {
+                "brandId": "brand-001",
+                "title": "Rimel la antrenament",
+                "description": "Un test de rimel la sală, filmat la lumină naturală. Arată produsul la început.",
+                "categories": [
+                  "beauty",
+                  "sport"
+                ],
+                "platforms": [
+                  "tiktok"
+                ],
+                "deliverable": {
+                  "format": "video_vertical",
+                  "countPerCreator": 1
+                },
+                "paidSlots": 5,
+                "feePerCreator": {
+                  "amountMinor": 50000,
+                  "currency": "RON"
+                },
+                "deliveryDeadline": "2026-12-19T18:00:00+02:00",
+                "terms": {
+                  "publishOnCreatorAccount": true,
+                  "organicRepostDays": 30,
+                  "paidAdsDays": 0,
+                  "rawFilesIncluded": false,
+                  "revisionRounds": 1,
+                  "paymentDueDaysAfterApproval": 7
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Succes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CampaignCreated"
+                },
+                "example": {
+                  "campaignId": "campaign-001",
+                  "nextClipId": "clip-001"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Brief invalid"
+          }
+        }
+      }
+    },
+    "/api/feedback": {
+      "post": {
+        "description": "Votul agenției despre stil. Upsert pe (campaignId, clipId): un vot repetat nu se numără de două ori, iar schimbarea verdictului înlocuiește votul anterior. Recalculează preferințele și ordonează creatorii descrescător după scor relativ. Exclude clipurile deja evaluate din deck și clipurile respinse din dovezi. Rankingul poate fi gol. nextClipId=null la epuizarea deckului.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Feedback"
+              },
+              "example": {
+                "campaignId": "campaign-001",
+                "clipId": "clip-001",
+                "verdict": "like"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Succes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FeedbackResult"
+                },
+                "example": {
+                  "preferences": {
+                    "talksToCamera": 0.12,
+                    "naturalLight": 0.08,
+                    "handheld": null,
+                    "humor": -0.02,
+                    "productEarly": 0.1,
+                    "fastCuts": 0,
+                    "polished": null,
+                    "textOnScreen": 0.05
+                  },
+                  "nextClipId": null,
+                  "creatorRanking": [
+                    {
+                      "creatorId": "creator-001",
+                      "score": 0.86,
+                      "supportingClipIds": [
+                        "clip-001"
+                      ],
+                      "reasons": [
+                        "În clipul apreciat, produsul apare la început."
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Verdict invalid sau clip neeligibil"
+          },
+          "404": {
+            "description": "Campanie sau clip inexistent"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Clip": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "creatorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "traits": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "talksToCamera": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "naturalLight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "handheld": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "humor": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "productEarly": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "fastCuts": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "polished": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              },
+              "textOnScreen": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1,
+                "description": "null = atribut nemăsurat."
+              }
+            },
+            "required": [
+              "talksToCamera",
+              "naturalLight",
+              "handheld",
+              "humor",
+              "productEarly",
+              "fastCuts",
+              "polished",
+              "textOnScreen"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "creatorId",
+          "traits"
+        ]
+      },
+      "Creator": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "displayName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "handle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "platforms": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "platform": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "followers": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "platform",
+                "followers"
+              ]
+            }
+          },
+          "avatarUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "portfolio": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "clipId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "mediaUrl": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "thumbnailUrl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "caption": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "clipId",
+                "mediaUrl",
+                "thumbnailUrl",
+                "caption"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "displayName",
+          "handle",
+          "location",
+          "categories",
+          "platforms",
+          "avatarUrl",
+          "portfolio"
+        ],
+        "examples": [
+          {
+            "id": "creator-001",
+            "displayName": "Vera",
+            "handle": "vera_demo",
+            "location": "București",
+            "categories": [
+              "beauty",
+              "sport"
+            ],
+            "platforms": [
+              {
+                "platform": "tiktok",
+                "followers": 8200
+              }
+            ],
+            "avatarUrl": "/media/vera.webp",
+            "portfolio": [
+              {
+                "clipId": "clip-001",
+                "mediaUrl": "/media/clip-001.mp4",
+                "thumbnailUrl": "/media/clip-001.webp",
+                "caption": "Test de rimel la sac"
+              }
+            ]
+          }
+        ]
+      },
+      "Brief": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "brandId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "platforms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "deliverable": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "format": {
+                "type": "string",
+                "minLength": 1
+              },
+              "countPerCreator": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "format",
+              "countPerCreator"
+            ]
+          },
+          "paidSlots": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "feePerCreator": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "amountMinor": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$"
+              }
+            },
+            "required": [
+              "amountMinor",
+              "currency"
+            ]
+          },
+          "deliveryDeadline": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "terms": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "publishOnCreatorAccount": {
+                "type": "boolean"
+              },
+              "organicRepostDays": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "paidAdsDays": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "rawFilesIncluded": {
+                "type": "boolean"
+              },
+              "revisionRounds": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "paymentDueDaysAfterApproval": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "publishOnCreatorAccount",
+              "organicRepostDays",
+              "paidAdsDays",
+              "rawFilesIncluded",
+              "revisionRounds",
+              "paymentDueDaysAfterApproval"
+            ]
+          }
+        },
+        "required": [
+          "brandId",
+          "title",
+          "description",
+          "categories",
+          "platforms",
+          "deliverable",
+          "paidSlots",
+          "feePerCreator",
+          "deliveryDeadline",
+          "terms"
+        ]
+      },
+      "CampaignCreated": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "campaignId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nextClipId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "campaignId",
+          "nextClipId"
+        ]
+      },
+      "Feedback": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "campaignId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "clipId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "pass",
+              "like",
+              "super"
+            ]
+          }
+        },
+        "required": [
+          "campaignId",
+          "clipId",
+          "verdict"
+        ]
+      },
+      "FeedbackResult": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "preferences": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "talksToCamera": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "naturalLight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "handheld": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "humor": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "productEarly": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "fastCuts": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "polished": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              },
+              "textOnScreen": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": -1,
+                "maximum": 1,
+                "description": "Pondere semnată. Pozitiv = preferință, negativ = evitare, zero = neutru, null = necunoscut."
+              }
+            },
+            "required": [
+              "talksToCamera",
+              "naturalLight",
+              "handheld",
+              "humor",
+              "productEarly",
+              "fastCuts",
+              "polished",
+              "textOnScreen"
+            ]
+          },
+          "nextClipId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "creatorRanking": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "creatorId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "supportingClipIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "reasons": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "required": [
+                "creatorId",
+                "score",
+                "supportingClipIds",
+                "reasons"
+              ]
+            }
+          }
+        },
+        "required": [
+          "preferences",
+          "nextClipId",
+          "creatorRanking"
+        ]
+      },
+      "ClipList": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "clips": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Clip"
+            }
+          }
+        },
+        "required": [
+          "clips"
+        ]
+      }
+    }
+  }
+}
